@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Treat 🥤</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page">
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+  <h1>Birthday Treats 🎁</h1>
+  <p>Daftar tempat dengan birthday treats. Habis cek daftarnya, klik tombol "Click Here to Make Itinerary". Feel free to add a few places from this list or some unlisted places.</p>
+  <iframe src="https://docs.google.com/spreadsheets/d/1j_YbbRmOMJTWK_wtNCbZqM_HYgkYpXUMay7axpWaHJM/edit?gid=0#gid=0" width="90%" height="400"></iframe>
+  <br><br>
+  <button onclick="window.open('https://maps.app.goo.gl/VNmvvDZNpPjgxv2Y9', '_blank')">📍 Click Here to Make Itinerary</button>
+  <br><br>
+  <button onclick="window.location.href='explore.html'">⬅ Kembali</button>
+<script src="script.js"></script>
+
+</body>
+</html>

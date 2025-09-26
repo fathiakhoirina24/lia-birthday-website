@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore - Happy Lia Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <script>
+    // Kalau belum login, lempar balik ke halaman login
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+  <h1>✨ Pilih Menu Explore ✨</h1>
+  <div class="menu-container">
+    <button onclick="window.location.href='resep.html'">🍪 Resep Makanan</button>
+    <button onclick="window.location.href='treat.html'">🎁 Birthday Treat</button>
+    <button onclick="window.location.href='wishes.html'">💌 Wishes</button>
+    <button onclick="window.location.href='gallery.html'">🖼️ Gallery</button>
+    <button onclick="window.location.href='song.html'">🎶 Theme Song</button>
+    <button onclick="window.location.href='gratitude.html'">📌 Gratitude Board</button>
+    <button onclick="window.location.href='photobooth.html'">📸 Photobooth</button>
+  </div>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">⬅ Kembali ke Home</button>
+<script src="script.js"></script>
+
+</body>
+</html>

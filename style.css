@@ -1,0 +1,399 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Warna tema */
+:root {
+  --ungu-pastel: #cdb4db;
+  --cream: #fff8e7;
+  --ungu-gelap: #a78ccf;
+}
+
+/* Halaman umum */
+body {
+  background-color: var(--cream);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Tampilan halaman */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 400px;
+  width: 90%;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Tombol */
+button {
+  padding: 10px 20px;
+  background-color: var(--ungu-pastel);
+  border: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--ungu-gelap);
+}
+
+.explore-btn {
+  margin-top: 10px;
+  background-color: #b99cd9;
+}
+
+/* Music player */
+.music-player {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 15px 0;
+}
+
+/* Menu explore */
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 10px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Background kertas */
+.paper-bg {
+  background-image: url("paper.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Container kertas */
+.paper-container {
+  background: url("paper.png") no-repeat center top;
+  background-size: 150% auto;
+  padding: 100px 80px;
+  max-width: 800px; 
+  min-height: 1000px; 
+  margin: auto;
+  overflow-y: auto;
+  background-color: transparent;
+}
+
+/* Judul di dalam paper */
+.paper-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3a2d2d;
+}
+
+/* Teks ucapan */
+.wishes-text {
+  font-family: 'Cormorant Garamond';
+  font-weight: bold;
+    text-align: justify;
+    margin-top: 15px;
+    font-size: 20px;
+    color: #444;
+}
+
+/* Tombol dalam paper */
+.paper-container button {
+  display: block;
+  margin: 20px auto;
+}
+
+/* ========================= */
+/* Gratitude Board Section   */
+/* ========================= */
+
+.board {
+  position: relative;
+  width: 700px;   /* ukuran papan */
+  margin: 20px auto;
+}
+
+.board-bg {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+.board-text {
+  font-family: 'Coming Soon';
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Sticky notes */
+.sticky-note {
+  position: absolute;
+  width: 160px;
+  min-height: 100px;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  box-shadow: 2px 4px 6px rgba(0,0,0,0.25);
+  color: #222;
+  transform: rotate(-2deg);
+  transition: transform 0.2s;
+
+   /* Tambahan untuk menengahkan tulisan */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center; /* Ini untuk memastikan teks terpusat secara horizontal */
+}
+
+
+.sticky-note:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+/* Warna sticky notes */
+.yellow { background: #fff9a6; }
+.pink   { background: #ffc7d3; }
+.green  { background: #baf2bb; }
+.purple { background: #c7c8ff; }
+
+/* Tambahan warna baru */
+.blue { background: #d0eaff; }
+.orange { background: #ffe0b2; }
+.light-green { background: #e0f7c6; }
+.red { background: #ddbadd; }
+
+/* Tombol kembali */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  background-color: #b39ddb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #7e57c2;
+}
+
+/* ========================= */
+/* Gallery Section           */
+/* ========================= */
+
+.page {
+    padding: 20px;
+    max-width: 1000px; /* Batasi lebar halaman agar konten di tengah */
+    margin: 0 auto; /* Tengahin halaman */
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Pastikan item di tengah secara horizontal */
+    gap: 30px; /* Jarak antar foto */
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.polaroid {
+    background: #fff;
+    padding: 10px 10px 30px 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+    transform: rotate(var(--rotate-deg, 0deg));
+    position: relative;
+    
+    /* Ini bagian pentingnya: atur lebar maksimal agar 3 foto muat */
+    width: 220px; /* Lebar total polaroid (img 200px + padding 20px) */
+    flex-shrink: 0; /* Pastikan polaroid tidak menyusut */
+}
+
+/* Mengatur efek miring untuk setiap foto (ini sudah bagus) */
+.polaroid:nth-child(2n) { transform: rotate(-5deg); }
+.polaroid:nth-child(3n) { transform: rotate(7deg); }
+.polaroid:nth-child(4n) { transform: rotate(-8deg); }
+.polaroid:nth-child(5n) { transform: rotate(3deg); }
+.polaroid:nth-child(6n) { transform: rotate(-6deg); }
+
+/* Efek saat kursor diarahkan ke foto */
+.polaroid:hover {
+    transform: rotate(0deg) scale(1.1);
+    z-index: 10;
+}
+
+.polaroid img {
+    width: 200px; /* Ukuran gambar yang ingin kamu tampilkan */
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    font-family: 'Caveat', cursive;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #444;
+}
+
+.page-title {
+    text-align: center;
+    color: #3d2f45;
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    display: block; /* Agar tombol kembali ada di baris sendiri */
+    width: fit-content; /* Lebar sesuai konten */
+    margin: 20px auto; /* Tengahin tombol */
+    padding: 10px 20px;
+    background-color: #d8c7e0; /* Warna ungu muda */
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #3d2f45;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #c0a8d0; /* Warna sedikit lebih gelap saat hover */
+}
+
+.recipe-book {
+    position: relative;
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #f8f8f8;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.recipe-page {
+    text-align: center;
+    padding: 20px;
+    transition: opacity 0.5s ease;
+}
+
+.recipe-page.hidden {
+    display: none;
+}
+
+.recipe-title {
+    font-size: 2em;
+    color: #3d2f45;
+    margin-bottom: 20px;
+}
+
+.recipe-photo {
+    max-width: 50%;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.recipe-video {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.navigation-buttons {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* ========================= */
+/* Photobooth Section        */
+/* ========================= */
+
+.photobooth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    max-width: 600px;
+    margin: 40px auto;
+    background-color: 
+#f5f5f5;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#countdown-timer {
+    font-size: 5em;
+    font-weight: bold;
+    color: #fff;
+    background: rgba(0,0,0,0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#camera-feed, #photo-canvas, #captured-photo {
+    width: 100%;
+    max-width: 500px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+}
+
+.controls {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.page-title {
+    margin-bottom: 0;
+}

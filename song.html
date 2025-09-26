@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theme Song 🎶</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page">
+  <script>
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "index.html";
+    }
+  </script>
+
+  <h1>Theme song: Ribs — Lorde 🎧</h1>
+  <video controls width="90%">
+  <source src="video.mp4" type="video/mp4">
+</video>
+  <p class="wishes-text">
+    Aku pilih lagu ini karena ada lirik yang aku suka "It drives you crazy, getting old" sama "you're the only friend I need".<br>
+    Pas banget sama momen ulang tahun, ngeliat umur makin nambah, pasti bikin overwhelmed dan seketika hidup rasanya kayak makin serius.<br>
+    Lagu ini yang nemenin aku selama ngerjain website nya 💜
+  </p>
+  <button onclick="window.location.href='explore.html'">⬅ Kembali</button>
+  <script src="script.js"></script>
+
+</body>
+</html>

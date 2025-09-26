@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>Happy Lia Day 🎉</title>
+
+<link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- Halaman Login -->
+
+<div id="loginPage" class="page">
+
+<h1>🎂 Happy Lia Day 🎂</h1>
+
+<p>Jawab pertanyaan ini untuk masuk ke website🎁</p>
+
+<p>"Apa rasa kesukaan lia?"</p>
+
+<input id="answer" type="text" placeholder="Ketik di sini..." />
+
+<button onclick="checkAnswer()">Submit</button>
+
+<p id="error-msg" class="hidden">Jawaban salah, coba lagi ya</p>
+
+</div>
+
+
+
+<!-- Halaman Home -->
+
+<div id="homePage" class="page hidden">
+
+<h1>Selamat Hari Lia Sedunia!</h1>
+
+<p>Halo Liaa! Klik tombol "Click Here to Explore" di bawah ini yaa untuk mulai explore 🎁</p>
+
+<p>Klik tombol "Play Music" biar buka website ini sambil dengerin lagu.</p>
+
+
+
+<!-- Music Player -->
+
+<div class="music-player">
+    <button id="playMusicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+    <div id="musicStatus" class="music-status"></div>
+    <input type="range" id="volumeSlider" min="0" max="100" value="50" onchange="changeVolume()">
+</div>
+
+<p>Atur volume ⬆️</p>
+
+<!-- Tombol Explore -->
+
+<button onclick="window.location.href='explore.html'" class="explore-btn">
+
+Click Here to Explore 🎀
+
+</button>
+
+
+
+
+ </div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
+

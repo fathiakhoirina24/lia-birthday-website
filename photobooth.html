@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photobooth Lia 📸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="photobooth-container">
+        <h1 class="page-title">📸 Photobooth Lia</h1>
+        
+        <div id="error-message" class="error hidden"></div>
+        <div id="success-message" class="success hidden"></div>
+        <div class="controls">
+            <button id="startBtn" onclick="startCamera()">🎥 Mulai Kamera</button>
+            <button id="takeBtn" class="hidden" onclick="takePhotoSequence()">📸 Ambil Foto</button>
+            <button id="resetBtn" class="hidden" onclick="resetPhotobooth()">🔄 Ulangi</button>
+            <a id="downloadBtn" class="hidden" onclick="downloadPhoto(this)" download="Photobooth-Lia.png">
+                <button>💾 Download</button>
+            </a>
+        </div>
+        <video id="camera-feed" class="hidden" autoplay playsinline></video>
+        <img id="captured-photo" class="hidden" alt="Captured photo">
+        
+        <div id="countdown-timer" class="hidden">3</div>
+        
+        <canvas id="photo-canvas" width="340" height="1200"></canvas>
+        
+        <!-- Photo frame custom -->
+        <img id="photo-frame" src="frame.png" style="display: none;" onload="console.log('Frame loaded successfully')" onerror="console.error('Frame failed to load')">
+        
+    
+    </div>
+
+    <script src="script.js"></script>
+<button class="back-btn" onclick="window.location.href='explore.html'">⬅ Kembali ke Explore</button>
+</body>
+</html>

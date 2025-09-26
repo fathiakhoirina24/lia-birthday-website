@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Resep 📖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="recipe-book">
+
+        <div id="page-1" class="recipe-page">
+            <h2 class="recipe-title">Kumpulan Resep</h2>
+            <img class="recipe-photo" src="cover.png" alt="Cover Buku Resep">
+            <p>Ini adalah kumpulan resep makanan yang bisa dicoba<br>untuk dibagiin ke mang odong.</p>
+        </div>
+
+        <div id="page-2" class="recipe-page hidden">
+            <h2 class="recipe-title">Choux Au Craquelin</h2>
+            <img class="recipe-photo" src="resep1.jpg" alt="Foto Makanan 1">
+           <button onclick="window.open('https://youtu.be/33ieDrOrxTc?si=PsLjXIx-ufks4BXQ', '_blank')">🥄Click Here to See Recipe</button>
+        </div>
+
+        <div id="page-3" class="recipe-page hidden">
+            <h2 class="recipe-title">Bolu Ketan Keju</h2>
+            <img class="recipe-photo" src="resep2.jpg" alt="Foto Makanan 2">
+            <button onclick="window.open('https://youtu.be/UqmN24qojH4?si=OR3RMy-Ao9g0IxJM', '_blank')">🥄Click Here to See Recipe</button>
+        </div>
+
+        <div id="page-4" class="recipe-page hidden">
+            <h2 class="recipe-title">Cookies</h2>
+            <img class="recipe-photo" src="resep4.png" alt="Foto Makanan 2">
+            <button onclick="window.open('https://youtu.be/sZTwCcHPbUo?si=WPMhEa4y9Wi1y4Gd', '_blank')">🥄Click Here to See Recipe</button>
+        </div>
+
+        <div id="page-5" class="recipe-page hidden">
+            <h2 class="recipe-title">Brownies</h2>
+            <img class="recipe-photo" src="resep 5.jpg" alt="Foto Makanan 2">
+            <button onclick="window.open('https://youtu.be/IvptYHSYewo?si=wt9enzooBXmzmEOT', '_blank')">🥄Click Here to See Recipe</button>
+        </div>
+
+        <div id="page-6" class="recipe-page hidden">
+            <h2 class="recipe-title">Nasi Uduk</h2>
+            <img class="recipe-photo" src="resep6.jpg" alt="Foto Makanan 2">
+            <button onclick="window.open('https://youtu.be/daystSEBzII?si=TuNwkQS0RDDqeBQh', '_blank')">🥄Click Here to See Recipe</button>
+        </div>
+
+        <div class="navigation-buttons">
+            <button id="prevBtn" onclick="prevPage()">← Prev</button>
+            <button id="nextBtn" onclick="nextPage()">Next →</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+<button class="back-btn" onclick="window.location.href='explore.html'">⬅ Kembali ke Explore</button>
+</body>
+</html>
